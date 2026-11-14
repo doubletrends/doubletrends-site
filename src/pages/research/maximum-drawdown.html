@@ -1,17 +1,17 @@
-<!-- ARTICLE: Maximum Drawdown — depth, duration, and sharpness -->
+<!-- ARTICLE: Maximum Drawdown: depth, duration, and sharpness -->
 <article class="article-page">
 
 <!-- Header -->
 <header class="article-hero article-hero-frame">
 <h1 class="article-title"> Maximum drawdown </h1>
-<p class="lead"> Maximum drawdown measures how far the market has fallen below a recent high. In practice the number gets a lot more useful when you read it next to <em>duration</em> and <em>sharpness</em>: the same 10% drop means something very different if it took two weeks instead of six months, or if the worst leg was sudden instead of gradual. </p>
+<p class="lead"> Maximum drawdown measures how far the market has fallen below a recent high. The number is more useful when you read it next to <em>duration</em> and <em>sharpness</em>: the same 10% drop means something very different if it took two weeks instead of six months, or if the worst leg was sudden instead of gradual. </p>
 </header>
 
 <!-- What it is -->
 <section class="article-section">
-<span class="tag-overline">What drawdown actually is</span>
+<span class="tag-overline">What drawdown is</span>
 <h2 class="article-h2"> Depth from a trailing high </h2>
-<p class="prose-p mb-4"> The drawdown on a given day is just one subtraction: today's close, expressed as a percentage below the highest close inside some lookback window. Pick a window, find the high, compare to today, report the percentage. </p>
+<p class="prose-p mb-4"> The drawdown on a given day is a single subtraction: today's close, expressed as a percentage below the highest close inside some lookback window. </p>
 <p class="prose-p mb-6"> The choice that matters is the window. Drawdown from an <em>all-time</em> high tells you something about long-run market memory but reacts slowly; drawdown from a <em>10-day</em> high reacts instantly but is mostly noise. The DoubleTrends&trade; Regime Indicator measures drawdown from a trailing one-year high. A year is long enough to ignore the weekly chop, and short enough that the &ldquo;recent peak&rdquo; still matters to how people feel about the market today. </p>
 <figure class="exhibit note-exhibit">
 <figcaption class="exhibit-head"><div><span class="exhibit-no">Exhibit 1</span><span class="exhibit-title">S&amp;P 500 drawdown from its trailing one-year high</span></div></figcaption>
@@ -28,14 +28,14 @@
 <div class="grid md:grid-cols-2 gap-4 mb-6">
 <div class="product-panel p-6">
 <h3 class="font-noto font-semibold text-lg mb-3" style="color: var(--color-rust);">Down 15% in three weeks</h3>
-<p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> A sudden shock. Forced de-risking, vol spiking, headlines screaming. This is the panic pattern, where buying the dip has historically paid. </p>
+<p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> A sudden shock, with forced de-risking, a volatility spike and alarming headlines. This is the panic pattern, where buying the dip has historically paid. </p>
 </div>
 <div class="product-panel p-6">
 <h3 class="font-noto font-semibold text-lg mb-3" style="color: var(--color-rust);">Down 15% over seven months</h3>
-<p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> A grinding bleed. Earnings revisions, macro deterioration, structural selling. This is the bear pattern, where false bottoms are common. </p>
+<p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> A slow grind lower, driven by earnings revisions, macro deterioration and structural selling. This is the bear pattern, where false bottoms are common. </p>
 </div>
 </div>
-<p class="prose-p mb-4"> Same depth, but a very different market underneath. The discipline is looking at both axes at once &mdash; depth and duration &mdash; instead of letting the percentage speak alone. </p>
+<p class="prose-p mb-4"> Reading depth and duration together separates the two, where the percentage alone cannot. </p>
 <p class="prose-p"> The engine tracks duration as the time elapsed since the trailing one-year high. Short duration with deep depth maps to panic. Long duration with deep depth is one of the inputs the bear overlay watches for. </p>
 <figure class="exhibit note-exhibit">
 <figcaption class="exhibit-head"><div><span class="exhibit-no">Exhibit 2</span><span class="exhibit-title">Depth and duration: every 10% decline since 1996</span></div></figcaption>
@@ -56,11 +56,11 @@
 <section class="article-section">
 <span class="tag-overline">How the engine uses these</span>
 <h2 class="article-h2"> Three numbers, one regime read </h2>
-<p class="prose-p mb-4"> Depth, duration and sharpness aren't the final answer. They are three of the inputs the regime classifier reads to decide whether a market is in calm, correction, panic, or bear. Roughly how they fit together: </p>
+<p class="prose-p mb-4"> Depth, duration and sharpness are three of the inputs the regime classifier reads to decide whether a market is in calm, correction, panic, or bear. Roughly how they fit together: </p>
 <div class="terminal-shell flex flex-col mb-6">
 <div class="px-5 py-4" style="border-bottom: 1px solid rgba(30,37,48,0.06);">
 <p class="font-mono text-sm mb-1" style="color: var(--color-dark);"> shallow depth, calm sharpness </p>
-<p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> Calm or correction. No signal eligibility &mdash; the engine refuses to fire here. </p>
+<p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> Calm or correction. Not eligible for a signal; the rule does not fire here. </p>
 </div>
 <div class="px-5 py-4" style="border-bottom: 1px solid rgba(30,37,48,0.06);">
 <p class="font-mono text-sm mb-1" style="color: var(--color-dark);"> off the recent ceiling + acute sharpness </p>
@@ -71,7 +71,7 @@
 <p class="font-open text-sm leading-relaxed" style="color: var(--color-muted);"> Bear regime. Fires allowed, but only after a harder confirmation bar. </p>
 </div>
 </div>
-<p class="prose-p"> These shapes do not stand alone &mdash; they combine with VIX, Fed funds, unemployment, and CPI to produce the final regime read. Drawdown is the inside view: how stressed price is on its own. The macro anchors are the outside view: whether the rest of the world agrees. The exact thresholds that turn each shape on or off are part of the production rule and are not published. </p>
+<p class="prose-p"> These shapes combine with VIX, Fed funds, unemployment, and CPI to produce the final regime read. Drawdown is the inside view: how stressed price is on its own. The macro anchors are the outside view: whether the rest of the world agrees. The exact thresholds that turn each shape on or off are part of the production rule and are not published. </p>
 <div class="mt-6">
 <div class="flex flex-wrap items-center gap-5">
 <a href="{{ROOT}}research/vix-percentile.html" class="text-primary hover:underline font-open text-sm font-semibold">See the volatility input that sits next to drawdown &rarr;</a>
@@ -88,14 +88,14 @@
 <!-- CTA -->
 <section class="cta-panel article-cta">
 <h3 class="text-dark font-noto font-bold text-2xl mb-3">From &ldquo;how deep&rdquo; to &ldquo;now.&rdquo;</h3>
-<p class="prose-p mb-6"> Drawdown describes the environment. We turn the dip thesis into a dated alert &mdash; one message when the rule's three gates clear on the S&amp;P 500 index. Built for ETF investors using funds such as VOO, SPY, or IVV. </p>
+<p class="prose-p mb-6"> Drawdown describes the environment. The alert is a single dated message, sent when the rule's three gates clear on the S&amp;P 500 index. Built for ETF investors using funds such as VOO, SPY, or IVV. </p>
 <a href="{{ROOT}}indicator/subscription.html" class="button-rust">See the product</a>
 </section>
 
 <!-- Method -->
 <section class="hairline pt-6">
 <p class="data-label mb-3">Method</p>
-<p class="fine-print"> Drawdown is computed from S&amp;P 500 price index daily closes (^GSPC) against a trailing one-year high. Duration is measured as time since that high. Sharpness reads the worst ten-day stretch within the trailing month. Exact threshold values used inside the regime classifier are part of the production logic and are not published. Educational information only &mdash; not financial, investment, or trading advice. Past performance does not guarantee future results. </p>
+<p class="fine-print"> Drawdown is computed from S&amp;P 500 price index daily closes (^GSPC) against a trailing one-year high. Duration is measured as time since that high. Sharpness reads the worst ten-day stretch within the trailing month. Exact threshold values used inside the regime classifier are part of the production logic and are not published. Educational information only. Not financial, investment, or trading advice. Past performance does not guarantee future results. </p>
 </section>
 
 </article>

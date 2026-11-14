@@ -128,7 +128,7 @@ const pages = [
     nav: 'indicator',
     title: 'The DoubleTrends™ Regime Indicator',
     crumb: 'DoubleTrends™',
-    desc:  'The DoubleTrends™ Regime Indicator: a rules-based daily classification of S&P 500 market stress — calm, correction, panic, bear — with a reversal signal eligible only under stress. Published as research, with history from December 1995.',
+    desc:  'The DoubleTrends™ Regime Indicator: a rules-based daily classification of S&P 500 market stress (calm, correction, panic, bear) with a reversal signal eligible only under stress. Published as research, with history from December 1995.',
   }),
   page('indicator/methodology.html', {
     headImage: 'sorter1940',
@@ -225,7 +225,7 @@ const pages = [
   companyPage('mission', {
     kind: 'about',
     title: 'Principles',
-    desc:  'The principles behind the DoubleTrends™ Regime Indicator: published rules, a complete public record, one narrow question answered well, and education over dependency.',
+    desc:  'The principles behind the DoubleTrends™ Regime Indicator: published rules, a complete public record, one narrow question answered well, and information instead of instructions.',
   }),
   companyPage('consulting', {
     priority: 0.8,
@@ -261,7 +261,7 @@ const pages = [
   }),
   legalPage('disclaimer', {
     title: 'Disclaimer',
-    desc:  'DoubleTrends L.L.C. provides educational, rules-based market information only — not financial, investment, trading, tax or legal advice. Investing involves risk.',
+    desc:  'DoubleTrends L.L.C. provides educational, rules-based market information only. It is not financial, investment, trading, tax or legal advice. Investing involves risk.',
   }),
 
   // ── utility pages ────────────────────────────────────────────────────────

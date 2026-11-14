@@ -6,7 +6,7 @@
     <div class="hero-text">
       {{BREADCRUMB}}
       <h1 class="display">Open-source signal validation</h1>
-      <p class="dek">AlphaVerify is an open-source framework built around one question every trading signal ought to face: does its apparent edge hold up against markets with no signal in them at all?</p>
+      <p class="dek">AlphaVerify is an open-source framework that tests whether a trading signal&rsquo;s apparent edge holds up against markets with no signal in them.</p>
       <p class="page-head-meta">
         <span><strong>License</strong> CC0 1.0 (public domain)</span>
         <span><strong>Language</strong> Python 3.12, PyTorch</span>
@@ -25,8 +25,8 @@
     <div class="prose">
       <span class="kicker">The question</span>
       <h2 class="h2" style="margin-top: 0.6rem;">An edge, or something any market would produce?</h2>
-      <p>Market folklore is full of conditions that supposedly change the odds: a golden cross, price above its 200-day average, unusually low bond yields. Measured on history, a lot of them do seem to shift the probability of a rise or a fall. The question is whether the shift is an edge, or something any market would produce by chance.</p>
-      <p>AlphaVerify answers it by running the same measurement on a thousand synthetic markets built with no memory, so by construction nothing in the past can predict the next day. A condition only counts if its real score beats 95% of the scores from those signal-free markets.</p>
+      <p>Market folklore is full of conditions that supposedly change the odds: a golden cross, price above its 200-day average, unusually low bond yields. Measured on history, a lot of them do seem to shift the probability of a rise or a fall. A shift that size can also turn up by chance in a market with no edge at all.</p>
+      <p>AlphaVerify checks for that by running the same measurement on a thousand synthetic markets built with no memory, so by construction nothing in the past can predict the next day. A condition only counts if its real score beats 95% of the scores from those signal-free markets.</p>
     </div>
     <figure class="exhibit">
       <figcaption class="exhibit-head"><div><span class="exhibit-no">Example</span><span class="exhibit-title">The golden cross against 1,000 signal-free markets</span></div></figcaption>
@@ -92,7 +92,7 @@
       <h2 class="h2" style="margin-top: 0.6rem;">What clearing does and does not mean</h2>
       <dl class="facts" style="margin-top: 1.25rem;">
         <dt>A memoryless null</dt>
-        <dd>Synthetic days are drawn independently, so the null has no volatility clustering or regimes. Clearing means a condition beats a market without memory &mdash; a test it has to pass, not proof of an edge you can use.</dd>
+        <dd>Synthetic days are drawn independently, so the null has no volatility clustering or regimes. Clearing means a condition beats a market without memory. A real edge has to pass that test, but passing it does not prove the edge is usable.</dd>
         <dt>Many tests</dt>
         <dd>A bin clears at a raw p-value below 0.05, without multiple-testing correction. Benjamini&ndash;Hochberg adjusted values are reported for context; when lots of bins are tested, some will clear by chance.</dd>
         <dt>Scope</dt>

@@ -26,13 +26,13 @@ const REGIMES = {
     code: 'p',
     label: 'Panic',
     definition: 'An acute decline from a recent high, or volatility in the top of its one-year range.',
-    eligibility: 'Eligible — every qualifying reversal',
+    eligibility: 'Eligible: every qualifying reversal',
   },
   bear: {
     code: 'b',
     label: 'Bear',
     definition: 'A deep, persistent drawdown with repeated oversold readings and macro pressure. Sticky until a material recovery.',
-    eligibility: 'Eligible — late-cluster reversals with same-day confirmation only',
+    eligibility: 'Eligible: late-cluster reversals with same-day confirmation only',
   },
 };
 
